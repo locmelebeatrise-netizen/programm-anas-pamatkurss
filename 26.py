@@ -1,5 +1,8 @@
 """"
-(docstring, 2.4 stunda) Beatrise Ločmele, 2.12.2026
+(docstring, 2.4 stunda) 
+Spēles nosaukums trakās bites
+Autors:Beatrise Ločmele
+Datums:2.12.2026
 """
 vards = input("Ievadi varoņa vārdu: ")
 speks = int(input("Uzbrukuma spēks: "))
