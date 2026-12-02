@@ -48,3 +48,6 @@ print(f"Vidēji {videji} somas")
 
 str, int vai float
 z=x+y
+
+## Pezīmes
+## Skaitļu duelītis: kā palaist 26.py, kāda ir tava formula, un viens teikums par to, kā iekārtoji savu darba vietu (ergonomika, 1.1 stunda)
